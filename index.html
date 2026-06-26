@@ -27,7 +27,7 @@
     .capa{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;overflow:hidden;background:linear-gradient(160deg,var(--cream) 0%,#E9FFF2 42%,#D9F6E5 72%,rgba(0,203,83,0.18) 100%)}
     .capa::before{content:'';position:absolute;width:600px;height:600px;border-radius:50%;top:-250px;right:-250px;background:radial-gradient(circle,rgba(0,203,83,0.10) 0%,transparent 70%)}
     .capa::after{content:'';position:absolute;width:420px;height:420px;border-radius:50%;bottom:-150px;left:-150px;background:radial-gradient(circle,rgba(13,28,48,0.08) 0%,transparent 70%)}
-    .capa-logo{max-width:950px;width:95%;height:auto;margin-bottom:40px;z-index:1;filter:drop-shadow(0 4px 20px rgba(0,203,83,0.2))}
+    .capa-logo{max-width:1120px;width:min(92%,1120px);height:auto;margin-bottom:40px;z-index:1;filter:drop-shadow(0 4px 20px rgba(0,203,83,0.2));image-rendering:auto}
     .capa h1{font-size:1.4rem;font-weight:300;letter-spacing:6px;text-transform:uppercase;color:var(--green-dark);z-index:1;margin-top:-5px}
     .capa small{font-size:0.85rem;letter-spacing:3px;text-transform:uppercase;color:var(--navy-light);opacity:0.65;font-weight:400;z-index:1}
     .secao{min-height:100vh;padding:100px 8%;display:flex;flex-direction:column;justify-content:center}
@@ -65,37 +65,40 @@
     .display-sans{font-family:var(--font-sans);font-size:1.15rem;line-height:1.9;color:var(--navy-light)}
     .tipo-meta{margin-top:20px;padding-top:20px;border-top:1px solid var(--cream-dark);font-size:0.9rem;color:var(--navy-light);line-height:1.8}
     .tipo-meta strong{color:var(--navy)}
-    .icon-display{display:flex;justify-content:center;align-items:center;margin:40px 0;padding:40px;background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .icon-display{display:flex;justify-content:center;align-items:center;margin:28px auto;padding:28px;background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow);max-width:720px}
     .icon-display.dark-bg{background:var(--dark)}
     .icon-display.mono-bg{background:var(--white);border:1px solid var(--cream-dark)}
-    .icon-display img{max-width:850px;width:100%;height:auto}
+    .icon-display img{max-width:520px;width:100%;height:auto;object-fit:contain}
     .icon-text{max-width:700px;font-size:1.1rem;line-height:1.9;color:var(--navy-light);margin-bottom:30px}
     .icon-download-container{text-align:center;margin-top:10px}
-    .icon-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(480px,1fr));gap:35px;margin-top:40px}
-    .icon-card{text-align:center}
+    .icon-grid{display:grid;grid-template-columns:repeat(2,minmax(280px,420px));justify-content:center;gap:24px;margin-top:30px}
+    .icon-card{text-align:center;max-width:420px;margin:0 auto;width:100%}
+    .icon-grid .icon-display{width:100%;max-width:420px;min-height:220px;margin:0 auto 18px;padding:24px}
+    .icon-grid .icon-display img{max-width:300px;max-height:180px}
     .icon-card h4{font-size:1.3rem;margin-top:15px;margin-bottom:6px;color:var(--navy);font-weight:700}
     .icon-card p{color:var(--navy-light);font-size:0.9rem;margin-bottom:15px}
     .download-btn{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,var(--green),var(--green-dark));color:var(--white);padding:14px 28px;border-radius:10px;text-decoration:none;font-size:0.9rem;font-weight:600;letter-spacing:0.5px;transition:var(--transition);border:none;cursor:pointer;box-shadow:0 4px 15px rgba(0,203,83,0.3)}
     .download-btn:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(0,203,83,0.4);background:linear-gradient(135deg,var(--green-light),var(--green))}
     .download-icon{width:18px;height:18px;fill:white;display:inline-block;vertical-align:middle}
-    .logo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(480px,1fr));gap:35px;margin-top:10px}
-    .logo-card{background:var(--cream);padding:50px 40px;border-radius:var(--radius);text-align:center;transition:var(--transition);box-shadow:var(--shadow)}
+    .logo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,420px));justify-content:center;gap:24px;margin-top:10px}
+    .logo-card{background:var(--cream);padding:32px 28px;border-radius:var(--radius);text-align:center;transition:var(--transition);box-shadow:var(--shadow);max-width:420px;margin:0 auto}
     .logo-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
     .logo-card.dark{background:var(--dark)}
     .logo-card.mono{background:var(--white);border:1px solid var(--cream-dark)}
-    .logo-card img{width:100%;max-width:750px;margin:0 auto 25px;display:block;height:auto;object-fit:contain}
+    .logo-card img{width:100%;max-width:340px;max-height:190px;margin:0 auto 20px;display:block;height:auto;object-fit:contain}
     .logo-section-title{font-size:1.8rem;color:var(--green-light);margin:50px 0 25px;font-weight:600;letter-spacing:1px}
     .logo-section-title:first-of-type{margin-top:10px}
-    .logo-card h4{font-size:1.4rem;margin-bottom:8px;color:var(--navy);font-weight:700}
+    .logo-card h4{font-size:1.2rem;margin-bottom:8px;color:var(--navy);font-weight:700}
     .logo-card.dark h4{color:var(--cream)}
     .logo-card p{color:var(--navy-light);font-size:0.9rem}
     .logo-card.dark p{color:rgba(247,250,246,0.55)}
-    .logo-download-container{margin-top:20px}
-    .historia-texto{max-width:800px;font-size:1.15rem;line-height:2;color:var(--navy-light);margin-bottom:50px}
-    .historia-destaque{background:linear-gradient(135deg,rgba(0,203,83,0.08),rgba(0,203,83,0.02));border-left:4px solid var(--green);padding:45px 50px;border-radius:0 var(--radius) var(--radius) 0;max-width:800px}
+    .logo-download-container{margin-top:16px}
+    .historia-texto{max-width:800px;font-size:1.15rem;line-height:2;color:var(--navy-light);margin:0 auto 50px;text-align:center}
+    .historia-destaque{background:linear-gradient(135deg,rgba(0,203,83,0.08),rgba(0,203,83,0.02));border-left:4px solid var(--green);padding:45px 50px;border-radius:0 var(--radius) var(--radius) 0;max-width:800px;margin:0 auto;text-align:center}
     .historia-destaque blockquote{font-family:var(--font-sans);font-size:2rem;font-weight:700;line-height:1.5;color:var(--green-dark);font-style:italic}
-    .galeria-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:30px;margin-bottom:60px}
-    .galeria-item{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);cursor:pointer;transition:var(--transition);background:var(--cream-dark);aspect-ratio:4/3.2;min-height:350px}
+    #historia h2,#historia .subtitulo{text-align:center;margin-left:auto;margin-right:auto}
+    .galeria-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,380px));justify-content:center;gap:22px;margin-bottom:60px}
+    .galeria-item{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);cursor:pointer;transition:var(--transition);background:var(--cream-dark);aspect-ratio:4/3;min-height:225px;max-width:380px;width:100%;justify-self:center}
     .galeria-item:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
     .galeria-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.5s ease}
     .galeria-item:hover img{transform:scale(1.04)}
@@ -134,8 +137,12 @@
     .rodape-divider{width:60px;height:2px;background:var(--green);margin:20px auto;opacity:0.4}
     .fade-in{opacity:0;transform:translateY(30px);transition:opacity 0.8s ease,transform 0.8s ease}
     .fade-in.visible{opacity:1;transform:translateY(0)}
+    @media(max-width:900px){
+      .historia-texto{font-size:1rem;line-height:1.85}
+      .historia-destaque{padding:34px 28px}
+    }
     @media(max-width:768px){
-      .capa-logo{max-width:none;width:120%;height:auto;margin-bottom:30px;transform:scale(1.1)}
+      .capa-logo{max-width:520px;width:94%;height:auto;margin-bottom:30px;transform:none}
       .capa h1{font-size:1.1rem;letter-spacing:3px}
       .capa small{font-size:0.75rem}
       .secao{padding:60px 6%;min-height:auto}
@@ -150,12 +157,19 @@
       .valores-grid{grid-template-columns:1fr}
       .tipo-exemplo{padding:25px}
       .display-serif{font-size:2.2rem}
-      .icon-display{padding:30px 20px}
-      .icon-display img{max-width:350px}
+      .icon-display{padding:24px 18px;max-width:420px}
+      .icon-display img{max-width:300px}
       .historia-destaque{padding:30px 25px}
       .historia-destaque blockquote{font-size:1.4rem}
-      .logo-card{padding:35px 25px}
-      .logo-card img{max-width:350px}
+      .logo-card{padding:28px 22px}
+      .logo-card img{max-width:300px;max-height:170px}
+    }
+    @media(max-width:520px){
+      .capa-logo{width:100%;max-width:360px}
+      .download-btn,.download-primary{width:100%;justify-content:center}
+      .icon-card,.logo-card{max-width:100%}
+      .icon-grid .icon-display{min-height:190px}
+      .icon-grid .icon-display img{max-width:240px;max-height:150px}
     }
   </style>
 </head>
@@ -194,10 +208,9 @@
   <section class="secao secao-alt" id="icone">
     <h2 class="fade-in">Ícone do Logo</h2>
     <p class="subtitulo fade-in">O carrinho com confirmação concentra a promessa central da PriceFood: compra aprovada, gestão simples e operação fluida.</p>
-    <div class="icon-display fade-in"><img src="images/iconlogo.png" alt="Ícone PriceFood" /></div>
-    <div class="icon-download-container fade-in"><a href="images/iconlogo.png" download="icone-pricefood-principal.png" class="download-btn">Baixar</a></div>
     <div class="icon-grid fade-in">
-      <div class="icon-card"><div class="icon-display dark-bg"><img src="images/iconlogonegativa.png" alt="Ícone PriceFood negativo" /></div><h4>Versão Negativa</h4><p>Para fundos escuros ou aplicações com alto contraste.</p><a href="images/iconlogonegativa.png" download="icone-pricefood-negativo.png" class="download-btn">Baixar</a></div>
+      <div class="icon-card"><div class="icon-display"><img src="images/iconlogo.png?v=hd" alt="Ícone PriceFood principal" /></div><h4>Versão Principal</h4><p>Uso preferencial em fundos claros.</p><a href="images/iconlogo.png" download="icone-pricefood-principal.png" class="download-btn">Baixar</a></div>
+      <div class="icon-card"><div class="icon-display dark-bg"><img src="images/iconlogonegativa.png?v=hd" alt="Ícone PriceFood negativo" /></div><h4>Versão Negativa</h4><p>Para fundos escuros ou aplicações com alto contraste.</p><a href="images/iconlogonegativa.png" download="icone-pricefood-negativo.png" class="download-btn">Baixar</a></div>
     </div>
   </section>
   <section class="secao secao-dark" id="logotipo">
@@ -217,8 +230,33 @@
   <section class="secao" id="historia">
     <h2 class="fade-in">A História da Marca</h2>
     <p class="subtitulo fade-in">Uma marca criada para simplificar compras no food service.</p>
-    <div class="historia-texto fade-in">A PriceFood nasce da necessidade de transformar processos de compra em uma rotina mais transparente, conectada e eficiente. A marca traduz a ideia de um pedido que sai do orçamento e chega à aprovação com menos ruído, apoiando administradores, fornecedores e unidades franqueadas em uma mesma jornada operacional.</div>
-    <div class="historia-destaque fade-in"><blockquote>"Comprar com clareza. Gerir com confiança."</blockquote></div>
+    <div class="historia-texto fade-in">
+
+A <strong>PriceFood</strong> nasceu da necessidade de resolver um problema muito comum dentro de restaurantes, franquias e empresas do setor alimentício: a dificuldade de comprar melhor, controlar fornecedores, comparar preços e manter uma gestão organizada dos pedidos e do estoque.
+
+<br>No dia a dia do food service, muitas compras ainda são feitas de forma manual, por mensagens, ligações, planilhas ou negociações sem padronização. Isso gera perda de tempo, falta de controle, preços diferentes entre fornecedores, erros no estoque e pouca clareza na hora de tomar decisões importantes.
+
+<br> Foi a partir dessa realidade que surgiu a PriceFood: uma plataforma criada para conectar <strong> franquias e fornecedores </strong> em um único ambiente digital, tornando o processo de compra mais simples, inteligente e eficiente.
+
+<br> A proposta da PriceFood é transformar a forma como empresas do setor alimentício compram seus produtos. A plataforma permite que o comprador compare preços, negocie diretamente com fornecedores, acompanhe pedidos, controle estoque, receba alertas importantes e utilize tecnologia para tomar decisões com mais segurança.
+
+<br>Mais do que um sistema de compras, a PriceFood foi pensada para ser uma ferramenta estratégica de gestão. Ela ajuda o restaurante a entender onde está gastando, quais fornecedores oferecem as melhores condições, quais produtos precisam de reposição e como reduzir desperdícios no processo de compra.
+
+<br> A plataforma é dividida em três áreas principais: <strong>Admin, Franquia e Fornecedor</strong>.
+
+<br> O <strong>Admin</strong> acompanha a gestão da franquia, visualiza dados, pedidos, gastos, fornecedores, estoque e alertas importantes do negócio.
+
+<br> A <strong>Franquia</strong> representa o comprador, que utiliza o aplicativo para fazer pedidos, comparar preços, conversar com fornecedores, acompanhar entregas e controlar o estoque de forma mais prática.
+
+<br> O <strong>Fornecedor</strong> tem seu próprio ambiente para cadastrar produtos, atualizar valores, receber pedidos, negociar com franquias, enviar informações de entrega e manter uma comunicação direta com seus clientes.
+
+<br><strong>Com recursos como comparação de preços, chat, notificações, controle de estoque, envio de nota fiscal, apoio de inteligência artificial e integração com tecnologias como leitores de código de barras, a PriceFood busca profissionalizar uma área essencial para qualquer empresa de alimentação: a compra de alimentos.</strong>
+
+<br> A marca nasce com o propósito de simplificar compras no food service, reduzir erros, aumentar a transparência entre compradores e fornecedores e ajudar restaurantes e franquias a economizarem com mais organização e inteligência.
+
+<br> Em resumo, a <strong>PriceFood</strong> é uma plataforma criada para modernizar o mercado de compras alimentícias, conectando tecnologia, gestão e fornecedores em uma solução completa para empresas que desejam comprar melhor, controlar mais e crescer com mais eficiência.
+</div>
+    <div class="historia-destaque fade-in"><blockquote>"Comprar com clareza e Segurança. Gerir com confiança."</blockquote></div>
   </section>
   <section class="secao secao-alt" id="aplicacoes">
     <h2 class="fade-in">Aplicações da Marca</h2>

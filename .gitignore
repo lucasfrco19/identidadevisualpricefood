@@ -5,3 +5,6 @@ pricefood-ai-logo-integrated-final.jpg
 review-comment-fixes.jpg
 compose_ai_applications.py
 generate_pricefood_identity.py
+
+.DS_Store
+Thumbs.db
