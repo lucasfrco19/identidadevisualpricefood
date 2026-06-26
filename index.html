@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Manual de Identidade Visual | PriceFood</title>
+  <meta name="description" content="Manual de Identidade Visual da PriceFood, com diretrizes de marca, paleta de cores, tipografia e aplicações." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    :root{
+      --green:#00CB53;--green-light:#71F29F;--green-dark:#005829;
+      --cream:#F7FAF6;--cream-dark:#E7F5ED;
+      --navy:#0D1C30;--navy-light:#243B57;
+      --dark:#07111F;--white:#FFFFFF;
+      --font-sans:'Montserrat','Helvetica Neue',Arial,sans-serif;
+      --font-page:'Helvetica Neue',Arial,sans-serif;
+      --shadow:0 8px 32px rgba(13,28,48,0.08);
+      --shadow-hover:0 16px 48px rgba(13,28,48,0.14);
+      --radius:16px;
+      --transition:all 0.4s cubic-bezier(0.25,0.46,0.45,0.94);
+    }
+    body{font-family:var(--font-page);background:var(--cream);color:var(--navy);line-height:1.7;-webkit-font-smoothing:antialiased}
+    .capa{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;position:relative;overflow:hidden;background:linear-gradient(160deg,var(--cream) 0%,#E9FFF2 42%,#D9F6E5 72%,rgba(0,203,83,0.18) 100%)}
+    .capa::before{content:'';position:absolute;width:600px;height:600px;border-radius:50%;top:-250px;right:-250px;background:radial-gradient(circle,rgba(0,203,83,0.10) 0%,transparent 70%)}
+    .capa::after{content:'';position:absolute;width:420px;height:420px;border-radius:50%;bottom:-150px;left:-150px;background:radial-gradient(circle,rgba(13,28,48,0.08) 0%,transparent 70%)}
+    .capa-logo{max-width:950px;width:95%;height:auto;margin-bottom:40px;z-index:1;filter:drop-shadow(0 4px 20px rgba(0,203,83,0.2))}
+    .capa h1{font-size:1.4rem;font-weight:300;letter-spacing:6px;text-transform:uppercase;color:var(--green-dark);z-index:1;margin-top:-5px}
+    .capa small{font-size:0.85rem;letter-spacing:3px;text-transform:uppercase;color:var(--navy-light);opacity:0.65;font-weight:400;z-index:1}
+    .secao{min-height:100vh;padding:100px 8%;display:flex;flex-direction:column;justify-content:center}
+    .secao h2{font-size:3rem;margin-bottom:16px;color:var(--green-dark);font-weight:700;letter-spacing:-1px;line-height:1.2}
+    .secao .subtitulo{font-size:1.15rem;color:var(--navy-light);margin-bottom:50px;max-width:700px;line-height:1.8}
+    .secao-alt{background:var(--cream-dark)}
+    .secao-dark{background:var(--dark);color:var(--cream)}
+    .secao-dark h2{color:var(--green-light)}
+    .secao-dark .subtitulo{color:rgba(247,250,246,0.65)}
+    .conceito-texto{max-width:800px;font-size:1.2rem;line-height:2;color:var(--navy);margin-bottom:50px}
+    .conceito-texto strong{color:var(--green-dark)}
+    .valores-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:30px;margin-top:20px}
+    .valor-card{padding:40px 30px;border-radius:var(--radius);box-shadow:var(--shadow);transition:var(--transition);position:relative;overflow:hidden}
+    .valor-card::before{content:'';position:absolute;top:0;left:0;width:4px;height:100%;transition:var(--transition)}
+    .valor-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+    .valor-card.ouro{background:linear-gradient(135deg,rgba(0,203,83,0.10),rgba(0,203,83,0.03))}
+    .valor-card.ouro::before{background:var(--green)}
+    .valor-card.creme-val{background:var(--white)}
+    .valor-card.creme-val::before{background:var(--cream-dark)}
+    .valor-card.grafite{background:linear-gradient(135deg,rgba(13,28,48,0.05),rgba(13,28,48,0.01))}
+    .valor-card.grafite::before{background:var(--navy)}
+    .valor-card h3{font-size:1.6rem;margin-bottom:10px;color:var(--navy);font-weight:700}
+    .valor-card p{color:var(--navy-light);font-size:0.95rem;line-height:1.7}
+    .cores-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:35px}
+    .cor-card{background:var(--white);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:var(--transition)}
+    .cor-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+    .cor-sample{height:180px;width:100%}
+    .cor-info{padding:28px 30px}
+    .cor-info h3{font-size:1.5rem;margin-bottom:10px;color:var(--navy);font-weight:700}
+    .cor-info p{font-size:0.95rem;line-height:1.7;color:var(--navy-light);margin-bottom:14px}
+    .codigo{display:inline-block;background:var(--cream);padding:6px 14px;border-radius:8px;font-family:'Courier New',monospace;font-size:0.9rem;font-weight:600;margin:3px 4px 3px 0;color:var(--navy)}
+    .tipo-exemplo{margin:20px 0 40px;padding:45px;background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .tipo-label{font-size:0.8rem;color:var(--green-dark);margin-bottom:20px;text-transform:uppercase;letter-spacing:3px;font-weight:600}
+    .display-serif{font-family:var(--font-sans);font-size:3.5rem;font-weight:800;line-height:1.25;margin-bottom:20px;color:var(--navy)}
+    .display-sans{font-family:var(--font-sans);font-size:1.15rem;line-height:1.9;color:var(--navy-light)}
+    .tipo-meta{margin-top:20px;padding-top:20px;border-top:1px solid var(--cream-dark);font-size:0.9rem;color:var(--navy-light);line-height:1.8}
+    .tipo-meta strong{color:var(--navy)}
+    .icon-display{display:flex;justify-content:center;align-items:center;margin:40px 0;padding:40px;background:var(--white);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .icon-display.dark-bg{background:var(--dark)}
+    .icon-display.mono-bg{background:var(--white);border:1px solid var(--cream-dark)}
+    .icon-display img{max-width:850px;width:100%;height:auto}
+    .icon-text{max-width:700px;font-size:1.1rem;line-height:1.9;color:var(--navy-light);margin-bottom:30px}
+    .icon-download-container{text-align:center;margin-top:10px}
+    .icon-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(480px,1fr));gap:35px;margin-top:40px}
+    .icon-card{text-align:center}
+    .icon-card h4{font-size:1.3rem;margin-top:15px;margin-bottom:6px;color:var(--navy);font-weight:700}
+    .icon-card p{color:var(--navy-light);font-size:0.9rem;margin-bottom:15px}
+    .download-btn{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,var(--green),var(--green-dark));color:var(--white);padding:14px 28px;border-radius:10px;text-decoration:none;font-size:0.9rem;font-weight:600;letter-spacing:0.5px;transition:var(--transition);border:none;cursor:pointer;box-shadow:0 4px 15px rgba(0,203,83,0.3)}
+    .download-btn:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(0,203,83,0.4);background:linear-gradient(135deg,var(--green-light),var(--green))}
+    .download-icon{width:18px;height:18px;fill:white;display:inline-block;vertical-align:middle}
+    .logo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(480px,1fr));gap:35px;margin-top:10px}
+    .logo-card{background:var(--cream);padding:50px 40px;border-radius:var(--radius);text-align:center;transition:var(--transition);box-shadow:var(--shadow)}
+    .logo-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover)}
+    .logo-card.dark{background:var(--dark)}
+    .logo-card.mono{background:var(--white);border:1px solid var(--cream-dark)}
+    .logo-card img{width:100%;max-width:750px;margin:0 auto 25px;display:block;height:auto;object-fit:contain}
+    .logo-section-title{font-size:1.8rem;color:var(--green-light);margin:50px 0 25px;font-weight:600;letter-spacing:1px}
+    .logo-section-title:first-of-type{margin-top:10px}
+    .logo-card h4{font-size:1.4rem;margin-bottom:8px;color:var(--navy);font-weight:700}
+    .logo-card.dark h4{color:var(--cream)}
+    .logo-card p{color:var(--navy-light);font-size:0.9rem}
+    .logo-card.dark p{color:rgba(247,250,246,0.55)}
+    .logo-download-container{margin-top:20px}
+    .historia-texto{max-width:800px;font-size:1.15rem;line-height:2;color:var(--navy-light);margin-bottom:50px}
+    .historia-destaque{background:linear-gradient(135deg,rgba(0,203,83,0.08),rgba(0,203,83,0.02));border-left:4px solid var(--green);padding:45px 50px;border-radius:0 var(--radius) var(--radius) 0;max-width:800px}
+    .historia-destaque blockquote{font-family:var(--font-sans);font-size:2rem;font-weight:700;line-height:1.5;color:var(--green-dark);font-style:italic}
+    .galeria-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(420px,1fr));gap:30px;margin-bottom:60px}
+    .galeria-item{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);cursor:pointer;transition:var(--transition);background:var(--cream-dark);aspect-ratio:4/3.2;min-height:350px}
+    .galeria-item:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+    .galeria-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.5s ease}
+    .galeria-item:hover img{transform:scale(1.04)}
+    .galeria-caption{position:absolute;bottom:0;left:0;right:0;background:linear-gradient(to top,rgba(7,17,31,0.88),transparent);color:white;padding:25px 20px 20px;transform:translateY(100%);transition:transform 0.4s ease}
+    .galeria-item:hover .galeria-caption{transform:translateY(0)}
+    .galeria-caption h4{font-size:1.1rem;margin-bottom:4px;font-weight:700}
+    .galeria-caption p{font-size:0.85rem;opacity:0.8}
+    .galeria-item .download-overlay{position:absolute;bottom:12px;right:12px;background:linear-gradient(135deg,var(--green),var(--green-dark));color:white;padding:8px 14px;border-radius:8px;font-size:0.8rem;opacity:0;transition:opacity 0.4s;text-decoration:none;z-index:10;display:inline-flex;align-items:center;gap:6px;font-weight:500}
+    .galeria-item:hover .download-overlay{opacity:1}
+    .app-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;margin-top:10px}
+    .app-card{background:var(--white);border-radius:var(--radius);text-align:center;transition:var(--transition);box-shadow:var(--shadow);overflow:hidden;position:relative}
+    .app-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+    .app-card-visual{height:220px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden;background:#f0f0f0}
+    .app-card-visual img{width:100%;height:100%;object-fit:cover;transition:transform 0.5s ease}
+    .app-card:hover .app-card-visual img{transform:scale(1.1)}
+    .app-card-visual::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(7,17,31,0.4),transparent);z-index:1}
+    .app-card-body{padding:28px 22px}
+    .app-card h4{font-size:1.2rem;margin-bottom:8px;color:var(--navy);font-weight:700}
+    .app-card p{color:var(--navy-light);font-size:0.88rem;line-height:1.7}
+    .lightbox{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(7,17,31,0.95);z-index:1000;justify-content:center;align-items:center;padding:20px;backdrop-filter:blur(10px)}
+    .lightbox.active{display:flex}
+    .lightbox-content{position:relative;max-width:90%;max-height:90%}
+    .lightbox-content img{max-width:100%;max-height:80vh;object-fit:contain;border-radius:12px;margin-top:60px;display:block}
+    .lightbox-close{position:absolute;top:0;right:0;color:white;font-size:1.8rem;cursor:pointer;background:linear-gradient(135deg,#ff4b2b,#ff416c);width:45px;height:45px;border-radius:10px;display:flex;align-items:center;justify-content:center;transition:var(--transition);z-index:1010;margin-top:5px;box-shadow:0 4px 15px rgba(255,75,43,0.3)}
+    .lightbox-download{position:absolute;top:0;right:55px;color:white;font-size:0.9rem;cursor:pointer;background:linear-gradient(135deg,var(--green),var(--green-dark));padding:0 20px;height:45px;border-radius:10px;display:flex;align-items:center;gap:8px;transition:var(--transition);text-decoration:none;z-index:1010;margin-top:5px;font-weight:600;box-shadow:0 4px 15px rgba(0,203,83,0.3)}
+    .bonus-secao{background:linear-gradient(135deg,rgba(0,203,83,0.08),rgba(0,203,83,0.02));padding:100px 8%;text-align:center;border-top:1px solid rgba(0,203,83,0.12)}
+    .bonus-card{background:var(--white);max-width:600px;margin:0 auto;padding:50px;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid rgba(0,203,83,0.15);transition:var(--transition)}
+    .bonus-card h3{font-size:1.8rem;color:var(--green-dark);margin-bottom:15px;font-weight:700}
+    .bonus-card p{color:var(--navy-light);margin-bottom:30px;font-size:1rem}
+    .download-primary{background:linear-gradient(135deg,var(--green),var(--green-dark));color:white;padding:16px 35px;border-radius:12px;font-weight:600;text-decoration:none;display:inline-flex;align-items:center;gap:10px;transition:0.3s;box-shadow:0 4px 15px rgba(0,203,83,0.3)}
+    .download-primary svg{width:20px;height:20px}
+    .rodape{background:var(--dark);color:var(--cream);padding:70px 8%;text-align:center}
+    .rodape h3{font-size:2rem;margin-bottom:8px;color:var(--green-light);font-weight:700}
+    .rodape .rodape-ano{opacity:0.5;font-size:1rem;margin-bottom:30px}
+    .rodape .rodape-nota{opacity:0.38;font-size:0.85rem;max-width:500px;margin:0 auto;line-height:1.7}
+    .rodape-divider{width:60px;height:2px;background:var(--green);margin:20px auto;opacity:0.4}
+    .fade-in{opacity:0;transform:translateY(30px);transition:opacity 0.8s ease,transform 0.8s ease}
+    .fade-in.visible{opacity:1;transform:translateY(0)}
+    @media(max-width:768px){
+      .capa-logo{max-width:none;width:120%;height:auto;margin-bottom:30px;transform:scale(1.1)}
+      .capa h1{font-size:1.1rem;letter-spacing:3px}
+      .capa small{font-size:0.75rem}
+      .secao{padding:60px 6%;min-height:auto}
+      .secao h2{font-size:2.2rem;margin-bottom:12px}
+      .secao .subtitulo{font-size:1rem;margin-bottom:35px}
+      .conceito-texto{font-size:1rem;line-height:1.8}
+      .cores-grid,.logo-grid,.icon-grid,.app-grid{grid-template-columns:1fr;gap:20px}
+      .galeria-grid{grid-template-columns:1fr;gap:20px}
+      .galeria-item{min-height:180px;aspect-ratio:16/9}
+      .galeria-item .download-overlay{top:12px;bottom:auto;right:12px;opacity:1}
+      .galeria-caption{padding:12px;background:linear-gradient(to top,rgba(7,17,31,0.9),transparent);transform:translateY(0)}
+      .valores-grid{grid-template-columns:1fr}
+      .tipo-exemplo{padding:25px}
+      .display-serif{font-size:2.2rem}
+      .icon-display{padding:30px 20px}
+      .icon-display img{max-width:350px}
+      .historia-destaque{padding:30px 25px}
+      .historia-destaque blockquote{font-size:1.4rem}
+      .logo-card{padding:35px 25px}
+      .logo-card img{max-width:350px}
+    }
+  </style>
+</head>
+<body>
+  <section class="capa" id="capa">
+    <img src="images/logo.png" alt="Logo PriceFood" class="capa-logo" />
+    <small>Food Service | Branding 2026</small>
+    <h1>Manual de Identidade Visual</h1>
+  </section>
+  <section class="secao" id="conceito">
+    <h2 class="fade-in">Conceito da Marca</h2>
+    <p class="subtitulo fade-in">A essência que guia cada decisão visual e comunicacional.</p>
+    <div class="conceito-texto fade-in">A identidade visual da <strong>PriceFood</strong> foi estruturada para comunicar agilidade, confiança e organização no ecossistema de compras para alimentação. O símbolo do carrinho com confirmação traduz pedidos concluídos, fornecedores conectados e operações mais simples para franquias, restaurantes e redes.</div>
+    <div class="valores-grid fade-in">
+      <div class="valor-card ouro"><h3>Verde</h3><p>O verde da marca comunica confirma&ccedil;&atilde;o, avan&ccedil;o e efici&ecirc;ncia. Ele aparece no selo de check e refor&ccedil;a a ideia de pedido aprovado.</p></div>
+      <div class="valor-card creme-val"><h3>Branco</h3><p>O branco cria respiro visual e mant&eacute;m a comunica&ccedil;&atilde;o limpa, leg&iacute;vel e objetiva em telas, documentos e materiais impressos.</p></div>
+      <div class="valor-card grafite"><h3>Azul-marinho</h3><p>O azul-marinho sustenta a percep&ccedil;&atilde;o de tecnologia, seguran&ccedil;a e controle, funcionando como base institucional da identidade.</p></div>
+    </div>
+  </section>
+  <section class="secao secao-alt" id="paleta">
+    <h2 class="fade-in">Paleta de Cores</h2>
+    <p class="subtitulo fade-in">Cores selecionadas para equilibrar tecnologia, compra inteligente e clareza operacional.</p>
+    <div class="cores-grid fade-in">
+      <div class="cor-card"><div class="cor-sample" style="background:linear-gradient(135deg,#00CB53,#005829)"></div><div class="cor-info"><h3>Verde</h3><p>Cor principal da marca, usada no selo de confirma&ccedil;&atilde;o e nos elementos de destaque.</p><span class="codigo">HEX: #00CB53</span><span class="codigo">RGB: 0, 203, 83</span><span class="codigo">CMYK: 100, 0, 59, 20</span></div></div>
+      <div class="cor-card"><div class="cor-sample" style="background:linear-gradient(135deg,#0D1C30,#243B57)"></div><div class="cor-info"><h3>Azul-marinho</h3><p>Cor institucional escura, usada no carrinho, no texto do logotipo e em fundos de alto contraste.</p><span class="codigo">HEX: #0D1C30</span><span class="codigo">RGB: 13, 28, 48</span><span class="codigo">CMYK: 73, 42, 0, 81</span></div></div>
+      <div class="cor-card"><div class="cor-sample" style="background:linear-gradient(135deg,#F7FAF6,#E7F5ED)"></div><div class="cor-info"><h3>Branco</h3><p>Tom claro de apoio para fundos, &aacute;reas de leitura e materiais com apar&ecirc;ncia limpa.</p><span class="codigo">HEX: #F7FAF6</span><span class="codigo">RGB: 247, 250, 246</span><span class="codigo">CMYK: 1, 0, 2, 2</span></div></div>
+    </div>
+  </section>
+  <section class="secao" id="tipografia">
+    <h2 class="fade-in">Tipografia</h2>
+    <p class="subtitulo fade-in">Uma família geométrica, limpa e funcional para comunicação digital e comercial.</p>
+    <div class="tipo-exemplo fade-in"><div class="tipo-label">Montserrat ExtraBold</div><div class="display-serif">Comprar melhor. Operar com mais controle.</div><div class="tipo-meta"><strong>Uso:</strong> títulos, chamadas institucionais e peças de campanha.</div></div>
+    <div class="tipo-exemplo fade-in"><div class="tipo-label">Montserrat Regular / Medium</div><div class="display-sans">A tipografia de apoio mantém alta legibilidade em dashboards, materiais comerciais, assinaturas e apresentações.</div><div class="tipo-meta"><strong>Uso:</strong> textos corridos, botões, descrições, legendas e interface.</div></div>
+    <div class="icon-download-container fade-in" style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:0"><a href="assets/fonts/Montserrat.zip" download class="download-btn">Baixar Montserrat</a><a href="assets/fonts/Montserrat-Regular.ttf" download class="download-btn">Baixar TTF Regular</a></div>
+  </section>
+  <section class="secao secao-alt" id="icone">
+    <h2 class="fade-in">Ícone do Logo</h2>
+    <p class="subtitulo fade-in">O carrinho com confirmação concentra a promessa central da PriceFood: compra aprovada, gestão simples e operação fluida.</p>
+    <div class="icon-display fade-in"><img src="images/iconlogo.png" alt="Ícone PriceFood" /></div>
+    <div class="icon-download-container fade-in"><a href="images/iconlogo.png" download="icone-pricefood-principal.png" class="download-btn">Baixar</a></div>
+    <div class="icon-grid fade-in">
+      <div class="icon-card"><div class="icon-display dark-bg"><img src="images/iconlogonegativa.png" alt="Ícone PriceFood negativo" /></div><h4>Versão Negativa</h4><p>Para fundos escuros ou aplicações com alto contraste.</p><a href="images/iconlogonegativa.png" download="icone-pricefood-negativo.png" class="download-btn">Baixar</a></div>
+    </div>
+  </section>
+  <section class="secao secao-dark" id="logotipo">
+    <h2 class="fade-in">Logotipos</h2>
+    <p class="subtitulo fade-in">Versões do logotipo para diferentes contextos de aplicação.</p>
+    <h3 class="logo-section-title fade-in">Logo Completo</h3>
+    <div class="logo-grid fade-in">
+      <div class="logo-card"><img src="images/logo.png" alt="Logo PriceFood principal" /><h4>Versão Principal</h4><p>Aplicação preferencial em fundos claros.</p><div class="logo-download-container"><a href="images/logo.png" download="logo-pricefood-principal.png" class="download-btn">Baixar</a></div></div>
+      <div class="logo-card dark"><img src="images/logonegativa.png" alt="Logo PriceFood negativo" /><h4>Versão Negativa</h4><p>Para fundos escuros ou pretos.</p><div class="logo-download-container"><a href="images/logonegativa.png" download="logo-pricefood-negativo.png" class="download-btn">Baixar</a></div></div>
+    </div>
+    <h3 class="logo-section-title fade-in">Logo Escrita</h3>
+    <div class="logo-grid fade-in">
+      <div class="logo-card"><img src="images/logoescrita.png" alt="Logo escrita principal" /><h4>Versão Principal</h4><p>Versão horizontal com escrita para materiais institucionais.</p><div class="logo-download-container"><a href="images/logoescrita.png" download="logoescrita-pricefood-principal.png" class="download-btn">Baixar</a></div></div>
+      <div class="logo-card dark"><img src="images/logoescritanegativa.png" alt="Logo escrita negativa" /><h4>Versão Negativa</h4><p>Para fundos escuros e peças digitais.</p><div class="logo-download-container"><a href="images/logoescritanegativa.png" download="logoescrita-pricefood-negativa.png" class="download-btn">Baixar</a></div></div>
+    </div>
+  </section>
+  <section class="secao" id="historia">
+    <h2 class="fade-in">A História da Marca</h2>
+    <p class="subtitulo fade-in">Uma marca criada para simplificar compras no food service.</p>
+    <div class="historia-texto fade-in">A PriceFood nasce da necessidade de transformar processos de compra em uma rotina mais transparente, conectada e eficiente. A marca traduz a ideia de um pedido que sai do orçamento e chega à aprovação com menos ruído, apoiando administradores, fornecedores e unidades franqueadas em uma mesma jornada operacional.</div>
+    <div class="historia-destaque fade-in"><blockquote>"Comprar com clareza. Gerir com confiança."</blockquote></div>
+  </section>
+  <section class="secao secao-alt" id="aplicacoes">
+    <h2 class="fade-in">Aplicações da Marca</h2>
+    <p class="subtitulo fade-in">Exemplos de como a marca se manifesta em diferentes contextos. Passe o mouse para ver detalhes.</p>
+    <div class="galeria-grid fade-in">
+      <div class="galeria-item" onclick="openLightbox('images/mockup-tablet.png','Tablet / Digital')"><img src="images/mockup-tablet.png" alt="Tablet / Digital" /><a href="images/mockup-tablet.png" download="pricefood-tablet-digital.png" class="download-overlay" onclick="event.stopPropagation();">Baixar</a><div class="galeria-caption"><h4>Tablet / Digital</h4><p>Interface e painel de gestão em dispositivo móvel.</p></div></div>
+      <div class="galeria-item" onclick="openLightbox('images/mockup-placa-fosca.png','Placa de Vidro Fosco')"><img src="images/mockup-placa-fosca.png" alt="Placa de Vidro Fosco" /><a href="images/mockup-placa-fosca.png" download="pricefood-placa-fosca.png" class="download-overlay" onclick="event.stopPropagation();">Baixar</a><div class="galeria-caption"><h4>Placa de Vidro Fosco</h4><p>Sinalização institucional para escritório e sala comercial.</p></div></div>
+      <div class="galeria-item" onclick="openLightbox('images/mockup-variacao.png','Cartões de Visita')"><img src="images/mockup-variacao.png" alt="Cartões de Visita" /><a href="images/mockup-variacao.png" download="pricefood-cartoes-visita.png" class="download-overlay" onclick="event.stopPropagation();">Baixar</a><div class="galeria-caption"><h4>Cartões de Visita</h4><p>Material gráfico comercial e institucional.</p></div></div>
+      <div class="galeria-item" onclick="openLightbox('images/mockup-balcão.png','Balcão / Atendimento')"><img src="images/mockup-balcão.png" alt="Balcão / Atendimento" /><a href="images/mockup-balcão.png" download="pricefood-balcao-atendimento.png" class="download-overlay" onclick="event.stopPropagation();">Baixar</a><div class="galeria-caption"><h4>Balcão / Atendimento</h4><p>Branding aplicado em ambiente de atendimento.</p></div></div>
+      <div class="galeria-item" onclick="openLightbox('images/mockup-tv.png','TV / Display')"><img src="images/mockup-tv.png" alt="TV / Display" /><a href="images/mockup-tv.png" download="pricefood-tv-display.png" class="download-overlay" onclick="event.stopPropagation();">Baixar</a><div class="galeria-caption"><h4>TV / Display</h4><p>Painel de comunicação e indicadores operacionais.</p></div></div>
+      <div class="galeria-item" onclick="openLightbox('images/mockup-copo.png','Copo e Cartões')"><img src="images/mockup-copo.png" alt="Copo e Cartões" /><a href="images/mockup-copo.png" download="pricefood-copo-cartoes.png" class="download-overlay" onclick="event.stopPropagation();">Baixar</a><div class="galeria-caption"><h4>Copo e Cartões</h4><p>Materiais promocionais e papelaria de apoio.</p></div></div>
+      <div class="galeria-item" onclick="openLightbox('images/mockup-janela.png','Janela / Fachada')"><img src="images/mockup-janela.png" alt="Janela / Fachada" /><a href="images/mockup-janela.png" download="pricefood-janela.png" class="download-overlay" onclick="event.stopPropagation();">Baixar</a><div class="galeria-caption"><h4>Janela / Fachada</h4><p>Marca aplicada em vidro e pontos de contato físicos.</p></div></div>
+      <div class="galeria-item" onclick="openLightbox('images/mockup-cadeira.png','Cadeira de Escritório')"><img src="images/mockup-cadeira.png" alt="Cadeira de Escritório" /><a href="images/mockup-cadeira.png" download="pricefood-cadeira.png" class="download-overlay" onclick="event.stopPropagation();">Baixar</a><div class="galeria-caption"><h4>Cadeira de Escritório</h4><p>Aplicação em mobiliário corporativo.</p></div></div>
+      <div class="galeria-item" onclick="openLightbox('images/mockup-placa-vidro.png','Placa de Vidro')"><img src="images/mockup-placa-vidro.png" alt="Placa de Vidro" /><a href="images/mockup-placa-vidro.png" download="pricefood-placa-vidro.png" class="download-overlay" onclick="event.stopPropagation();">Baixar</a><div class="galeria-caption"><h4>Placa de Vidro</h4><p>Sinalização premium em vidro.</p></div></div>
+      <div class="galeria-item" onclick="openLightbox('images/mockuppapeltimbrado.png','Papel Timbrado','images/papeltimbrado.png')"><img src="images/mockuppapeltimbrado.png" alt="Papel Timbrado" /><a href="images/papeltimbrado.png" download="pricefood-papel-timbrado.png" class="download-overlay" onclick="event.stopPropagation();">Baixar</a><div class="galeria-caption"><h4>Papel Timbrado</h4><p>Material de expediente oficial.</p></div></div>
+    </div>
+  </section>
+  <section class="secao" id="possibilidades">
+    <h2 class="fade-in">Possibilidades de Uso</h2>
+    <p class="subtitulo fade-in">Todos os pontos de contato onde a marca pode ser aplicada.</p>
+    <div class="app-grid fade-in">
+      <div class="app-card"><div class="app-card-visual"><img src="images/mockup-tablet.png" alt="Aplicação digital" /></div><div class="app-card-body"><h4>Digital</h4><p>Website, plataforma, dashboards, assinatura de e-mail e materiais comerciais digitais.</p></div></div>
+      <div class="app-card"><div class="app-card-visual"><img src="images/mockup-variacao.png" alt="Material gráfico" /></div><div class="app-card-body"><h4>Material Gráfico</h4><p>Cartões, apresentações, folders, propostas e comunicação de vendas.</p></div></div>
+      <div class="app-card"><div class="app-card-visual"><img src="images/mockup-balcão.png" alt="Espaço físico" /></div><div class="app-card-body"><h4>Espaço Físico</h4><p>Sinalização interna, recepção, salas comerciais e eventos do setor food service.</p></div></div>
+      <div class="app-card"><div class="app-card-visual"><img src="images/mockuppapeltimbrado.png" alt="Papelaria" /></div><div class="app-card-body"><h4>Papelaria</h4><p>Papel timbrado, blocos, envelopes e materiais administrativos.</p></div></div>
+      <div class="app-card"><div class="app-card-visual"><img src="images/fachada.png" alt="Fachada" /></div><div class="app-card-body"><h4>Fachada</h4><p>Letreiro externo, adesivação de vidro e identificação institucional.</p></div></div>
+    </div>
+  </section>
+  <div class="lightbox" id="lightbox" onclick="closeLightbox(event)"><div class="lightbox-content"><span class="lightbox-close" onclick="closeLightbox(event)">&times;</span><a id="lightbox-download" href="" download="" class="lightbox-download" onclick="event.stopPropagation();">Baixar Imagem</a><img id="lightbox-img" src="" alt="" /></div></div>
+  <section class="bonus-secao" id="bonus">
+    <div class="bonus-card fade-in"><h3>Bônus: Papel Timbrado</h3><p>Modelo oficial de papel timbrado institucional em PDF e PNG para uso imediato.</p><div style="display:flex;justify-content:center;gap:10px;margin-top:10px"><a href="papel_timbrado_pricefood.pdf" download class="download-primary btn-mobile-small">Baixar PDF</a><a href="images/papeltimbrado.png" download class="download-primary btn-mobile-small" style="background:linear-gradient(135deg,var(--navy),var(--dark))">Baixar PNG</a></div></div>
+  </section>
+  <footer class="rodape"><h3>PriceFood</h3><p class="rodape-ano">Food Service | 2026</p><div class="rodape-divider"></div><p class="rodape-nota">Este manual apresenta as diretrizes fundamentais da identidade visual da marca. Todas as aplicações devem seguir as especificações aqui documentadas para garantir consistência e integridade visual.</p></footer>
+  <script>
+    function openLightbox(src,alt,downloadSrc){const lb=document.getElementById('lightbox'),img=document.getElementById('lightbox-img'),dl=document.getElementById('lightbox-download');const file=downloadSrc||src;img.src=src;img.alt=alt;dl.href=file;dl.download='pricefood-'+file.split('/').pop();lb.classList.add('active');document.body.style.overflow='hidden';}
+    function closeLightbox(e){if(e.target.id==='lightbox'||e.target.classList.contains('lightbox-close')||e.target.tagName==='SPAN'){document.getElementById('lightbox').classList.remove('active');document.body.style.overflow='auto';}}
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'){const lb=document.getElementById('lightbox');if(lb.classList.contains('active'))closeLightbox({target:lb});}});
+    const observer=new IntersectionObserver((entries)=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}});},{threshold:0.1,rootMargin:'0px 0px -50px 0px'});
+    document.querySelectorAll('.fade-in').forEach(el=>observer.observe(el));
+  </script>
+</body>
+</html>
